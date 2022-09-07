@@ -38,7 +38,7 @@ public class UserRegisterServlet extends HttpServlet {
         if(Objects.equals(register, "xwj666")){
             if (password.length()>=6){
                 if(service.auth(username,password, req.getSession())){
-                    resp.getWriter().write("register success!");
+                    resp.sendRedirect("user login");
                 }
             }
             else {
